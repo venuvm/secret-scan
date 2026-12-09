@@ -1,0 +1,27 @@
+# In each application repo: .github/workflows/fortify.yml
+name: Fortify SAST
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write   # results in the GitHub Security tab
+
+jobs:
+  fortify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4   # EDIT: match your build tool
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: fortify/github-action@v3
+        env:
+          SSC_URL: ${{ vars.SSC_URL }}
+          SSC_TOKEN: ${{ secrets.SSC_TOKEN }}
+          SC_SAST_TOKEN: ${{ secrets.SC_SAST_TOKEN }}
+          DO_CHECK_POLICY: "true"   # run the policy check after the scan
