@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RulePack xmlns="xmlns://www.fortifysoftware.com/schema/rules"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RulePack">
+    <RulePackID>2FAE8937-FAD4-4276-8333-7CAACB88363C</RulePackID>
+    <SKU>SKU-2FAE8937-FAD4-4276-8333-7CAACB88363C</SKU>
+    <Name><![CDATA[CUSTOM.xml]]></Name>
+    <Version>1.0</Version>
+    <Description><![CDATA[Description for CUSTOM.xml]]></Description>
+    <Rules version="24.2.0">
+        <RuleDefinitions>
+        </RuleDefinitions>
+    </Rules>
+</RulePack>
